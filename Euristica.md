@@ -19,7 +19,7 @@ Ordinati secondo quantitativo di punti da dare (più in alto, do più punti, pi�
 Ordinati secondo quantitativo di punti da togliere (più in alto, tolgo più punti, più in basso, tolgo meno punti)
 
 1. Re mangiato 
-2. Nemico nelle direzioni ortogonali attorno alla pedina (raggio 1) e altro nemico nella direzione opposta (raggio infinito. **NB questo valore è sempre negativo, invariante rispetto al ruolo**)
+2. Nemico/ostacolo nelle direzioni ortogonali attorno alla pedina (raggio 1) e altro nemico nella direzione opposta (raggio infinito. **NB questo valore è sempre negativo, invariante rispetto al ruolo**)
 3. Neri vicino ad escape in direzione del re (da annullare in caso di re in fortezza, aumentare quanto più il re è vicino agli escape) 
 4. Ostacolo nelle direzioni ortogonali attorno alla pedina ( raggio 1. **NB questo valore è sempre negativo, invariante rispetto al ruolo**) 
 6. Pedine perse (**NB questo valore è sempre negativo, invariante rispetto al ruolo**)
