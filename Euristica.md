@@ -21,5 +21,5 @@ Ordinati secondo quantitativo di punti da togliere (più in alto, tolgo più pun
 1. Re accerchiato (**considerare la vicinanza del re alla fortezza**)
 2. Ostacolo nel quadrato attorno alla pedina (**NB questo valore è sempre negativo, invariante rispetto al ruolo**)
 3. Nemici nel quadrato attorno alla pedina (almeno due **NB questo valore è sempre negativo, invariante rispetto al ruolo**)
-4. Pedine perse (**NB questo valore è sempre negativo, invariante rispetto al ruolo**)
-5. Neri 
+4. Neri vicino agli escape 
+5. Pedine perse (**NB questo valore è sempre negativo, invariante rispetto al ruolo**)
