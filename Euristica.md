@@ -11,7 +11,7 @@ Ordinati secondo quantitativo di punti da dare (più in alto, do più punti, pi�
 
 1. Re entra in escape
 2. Re vicino ad un escape 
-3. Pedine mangiate
+3. Pedine mangiate (**NB questo valore è sempre positivo, invariante rispetto al ruolo**) 
 
 
 ### Valori per euristica in negativo
