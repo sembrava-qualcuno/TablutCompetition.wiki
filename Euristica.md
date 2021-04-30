@@ -11,15 +11,15 @@ Ordinati secondo quantitativo di punti da dare (più in alto, do più punti, pi�
 
 1. Re entra in escape
 2. Re vicino ad un escape 
-4. Pedine mangiate
+3. Pedine mangiate
 
 
 ### Valori per euristica in negativo
 
 Ordinati secondo quantitativo di punti da togliere (più in alto, tolgo più punti, più in basso, tolgo meno punti)
 
-1. Re accerchiato (**considerare la vicinanza del re alla fortezza**)
-2. Ostacolo nelle direzioni ortogonali attorno alla pedina ( raggio 1. **NB questo valore è sempre negativo, invariante rispetto al ruolo**)
-3. Nemico nelle direzioni ortogonali attorno alla pedina (raggio 1) e altro nemico nella direzione opposta (raggio infinito. **NB questo valore è sempre negativo, invariante rispetto al ruolo**)
-4. Neri vicino ad escape in direzione del re (da annullare in caso di re in fortezza, aumentare quanto più il re è vicino agli escape)
-5. Pedine perse (**NB questo valore è sempre negativo, invariante rispetto al ruolo**)
+1. Re mangiato 
+2. Nemico nelle direzioni ortogonali attorno alla pedina (raggio 1) e altro nemico nella direzione opposta (raggio infinito. **NB questo valore è sempre negativo, invariante rispetto al ruolo**)
+3. Ostacolo nelle direzioni ortogonali attorno alla pedina ( raggio 1. **NB questo valore è sempre negativo, invariante rispetto al ruolo**)
+5. Neri vicino ad escape in direzione del re (da annullare in caso di re in fortezza, aumentare quanto più il re è vicino agli escape)
+6. Pedine perse (**NB questo valore è sempre negativo, invariante rispetto al ruolo**)
