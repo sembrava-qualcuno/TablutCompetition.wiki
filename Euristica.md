@@ -2,6 +2,8 @@
 
 ## Considerazioni generali
 
+OSTACOLO (per una pedina che non è re): CAMPO, FORTEZZA, ESCAPE.
+
 Ogni giocatore massimizza nella sua euristica, quindi va creata una sola euristica e cambiare il segno dei punti da dare/togliere in base al ruolo del giocatore (bianco/nero) passato come parametro. I ragionamenti seguenti verranno condotti per i bianchi.
 Per tenere conto del fatto che non si deve tornare allo stesso stato forse bisognerebbe utilizzare grafi?
 
