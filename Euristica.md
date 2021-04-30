@@ -11,7 +11,6 @@ Ordinati secondo quantitativo di punti da dare (più in alto, do più punti, pi�
 
 1. Re entra in escape
 2. Re vicino ad un escape 
-3. Nemico nelle direzioni ortogonali attorno alla pedina (raggio 1), ma alleato/ostacolo nella direzione opposta di raggio 2 (possibile nemico mangiato **NB questo valore è sempre positivo, invariante rispetto al ruolo**)
 4. Pedine mangiate
 
 
