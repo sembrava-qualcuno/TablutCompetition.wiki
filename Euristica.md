@@ -10,7 +10,7 @@ Per tenere conto del fatto che non si deve tornare allo stesso stato forse bisog
 Ordinati secondo quantitativo di punti da dare (più in alto, do più punti, più in basso, do meno punti)
 
 1. Quanto il re è vicino ad un escape (in caselle)
-2. Nemico in quadrato attorno alla pedina, ma alleato nel quadrato di raggio 2 (possibile nemico mangiato)
+2. Nemico in quadrato attorno alla pedina, ma alleato nel quadrato di raggio 2 (possibile nemico mangiato **NB questo valore è sempre positivo, invariante rispetto al ruolo**)
 3. 
 
 
