@@ -1,4 +1,4 @@
-# Brainstorming
+# Brainstorming euristica
 
 ## Considerazioni generali
 
@@ -11,10 +11,13 @@ Ordinati secondo quantitativo di punti da dare (più in alto, do più punti, pi�
 
 1. Quanto il re è vicino ad un escape (in caselle)
 2. Nemico in quadrato attorno alla pedina, ma alleato nel quadrato di raggio 2 (possibile nemico mangiato)
+3. 
+
 
 ### Valori per euristica in negativo
 
 Ordinati secondo quantitativo di punti da togliere (più in alto, tolgo più punti, più in basso, tolgo meno punti)
 
-1. Re accerchiato
-2. Ostacoli nel quadrato attorno alla pedina (**NB questo valore è sempre negativo, invariante rispetto al ruolo**)
+1. Re accerchiato (**considerare la vicinanza del re alla fortezza**)
+2. Ostacoli/nemici nel quadrato attorno alla pedina (**NB questo valore è sempre negativo, invariante rispetto al ruolo**)
+3. Pedine perse
