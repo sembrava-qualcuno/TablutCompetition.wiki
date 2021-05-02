@@ -13,17 +13,17 @@ Per tenere conto del fatto che non si deve tornare allo stesso stato forse bisog
 
 Ordinati secondo quantitativo di punti da dare (più in alto, do più punti, più in basso, do meno punti)
 
-1. Re entra in escape [valore 100]
-2. Re vicino ad un escape [valore 10]
-3. Pedine mangiate (**NB questo valore è sempre positivo, invariante rispetto al ruolo**) [ 2 * numero di pedine mangiate per bianco e 3 * per nero, questo per rendere il nero più aggressivo e il bianco più difensivo, in quanto i neri hanno molte più pedine dei bianchi] 
+1. Re entra in escape [nome: kingEscaped, valore: 100]
+2. Re vicino ad un escape [nome: jingNearEscape, valore: 20]
+3. Pedine mangiate (**NB questo valore è sempre positivo, invariante rispetto al ruolo**) [nome: pawnsEaten, valore: 2 * numero di pedine mangiate per bianco e 3 * per nero, questo per rendere il nero più aggressivo e il bianco più difensivo, in quanto i neri hanno molte più pedine dei bianchi] 
 
 
 ### Valori per euristica in negativo
 
 Ordinati secondo quantitativo di punti da togliere (più in alto, tolgo più punti, più in basso, tolgo meno punti)
 
-1. Re mangiato [-100]
-2. Nemico/ostacolo nelle direzioni ortogonali attorno alla pedina (raggio 1) e altro nemico nella direzione opposta (raggio infinito. **NB questo valore è sempre negativo, invariante rispetto al ruolo**)
+1. Re mangiato [nome: kingEaten, valore: -100]
+2. Nemico/ostacolo nelle direzioni ortogonali attorno alla pedina (raggio 1) e altro nemico nella direzione opposta (raggio infinito. **NB questo valore è sempre negativo, invariante rispetto al ruolo**) [nome: eatablePosition, valore: -20]
 3. Neri vicino ad escape in direzione del re (da annullare in caso di re in fortezza, aumentare quanto più il re è vicino agli escape) 
-4. Pedine perse (**NB questo valore è sempre negativo, invariante rispetto al ruolo**) [stessa questione delle pedine mangiate, ma con valori alla rovescia]
+4. Pedine perse (**NB questo valore è sempre negativo, invariante rispetto al ruolo**) [nome: pawnsLost, stessa questione delle pedine mangiate, ma con valori alla rovescia]
 5. Ostacolo nelle direzioni ortogonali attorno alla pedina ( raggio 1. **NB questo valore è sempre negativo, invariante rispetto al ruolo**) 
