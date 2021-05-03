@@ -13,8 +13,8 @@ Per tenere conto del fatto che non si deve tornare allo stesso stato forse bisog
 
 Ordinati secondo quantitativo di punti da dare (più in alto, do più punti, più in basso, do meno punti)
 
-1. Re entra in escape [nome: kingEscaped, valore: 1000]
-2. Re vicino ad un escape [nome: jingNearEscape, valore: 20]
+1. Re entra in escape [nome: kingEscaped, valore: 100]
+2. Re in linea ad un escape libero [nome: kingCouldEscape, valore: 40]
 3. Pedine mangiate (**NB questo valore è sempre positivo, invariante rispetto al ruolo**) [nome: pawnsEaten, valore: 2 * numero di pedine mangiate per bianco e 3 * per nero, questo per rendere il nero più aggressivo e il bianco più difensivo, in quanto i neri hanno molte più pedine dei bianchi] 
 
 
