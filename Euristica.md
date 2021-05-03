@@ -13,7 +13,7 @@ Per tenere conto del fatto che non si deve tornare allo stesso stato forse bisog
 
 Ordinati secondo quantitativo di punti da dare (più in alto, do più punti, più in basso, do meno punti)
 
-1. Re entra in escape [nome: kingEscaped, valore: 100]
+1. Re entra in escape [nome: kingEscaped, valore: 1000]
 2. Re vicino ad un escape [nome: jingNearEscape, valore: 20]
 3. Pedine mangiate (**NB questo valore è sempre positivo, invariante rispetto al ruolo**) [nome: pawnsEaten, valore: 2 * numero di pedine mangiate per bianco e 3 * per nero, questo per rendere il nero più aggressivo e il bianco più difensivo, in quanto i neri hanno molte più pedine dei bianchi] 
 
@@ -22,7 +22,7 @@ Ordinati secondo quantitativo di punti da dare (più in alto, do più punti, pi�
 
 Ordinati secondo quantitativo di punti da togliere (più in alto, tolgo più punti, più in basso, tolgo meno punti)
 
-1. Re mangiato [nome: kingEaten, valore: -100]
+1. Re mangiato [nome: kingEaten, valore: -1000]
 2. Nemico/ostacolo nelle direzioni ortogonali attorno alla pedina (raggio 1) e altro nemico nella direzione opposta (raggio infinito. **NB questo valore è sempre negativo, invariante rispetto al ruolo**) [nome: eatablePosition, valore: -20]
 3. Neri vicino ad escape in direzione del re (da annullare in caso di re in fortezza, aumentare quanto più il re è vicino agli escape e quanti più neri stanno bloccando l'escape) [nome: blackBlockingEscapes, valore: -4 * numero di neri che bloccano escape vicino al re -1 * numero di righe/colonne di lontananza da fortezza da parte del re e vicinanza agli escape bloccati]
 4. Pedine perse (**NB questo valore è sempre negativo, invariante rispetto al ruolo**) [nome: pawnsLost, stessa questione delle pedine mangiate, ma con valori alla rovescia]
