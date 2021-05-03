@@ -24,6 +24,6 @@ Ordinati secondo quantitativo di punti da togliere (più in alto, tolgo più pun
 
 1. Re mangiato [nome: kingEaten, valore: -100]
 2. Nemico/ostacolo nelle direzioni ortogonali attorno alla pedina (raggio 1) e altro nemico nella direzione opposta (raggio infinito. **NB questo valore è sempre negativo, invariante rispetto al ruolo**) [nome: eatablePosition, valore: -20]
-3. Neri vicino ad escape in direzione del re (da annullare in caso di re in fortezza, aumentare quanto più il re è vicino agli escape) 
+3. Neri vicino ad escape in direzione del re (da annullare in caso di re in fortezza, aumentare quanto più il re è vicino agli escape e quanti più neri stanno bloccando l'escape) [nome: blackBlockingEscapes, valore: -2 * numero di neri che bloccano escape vicino al re -1 * numero di righe/colonne di lontananza da fortezza da parte del re e vicinanza agli escape bloccati]
 4. Pedine perse (**NB questo valore è sempre negativo, invariante rispetto al ruolo**) [nome: pawnsLost, stessa questione delle pedine mangiate, ma con valori alla rovescia]
-5. Ostacolo nelle direzioni ortogonali attorno alla pedina ( raggio 1. **NB questo valore è sempre negativo, invariante rispetto al ruolo**) 
+5. Ostacolo nelle direzioni ortogonali attorno alla pedina ( raggio 1. **NB questo valore è sempre negativo, invariante rispetto al ruolo**) [nome: nearObstacle, valore: -3]
