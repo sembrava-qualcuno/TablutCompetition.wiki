@@ -2,7 +2,7 @@
 
 ## Considerazioni generali
 
-OSTACOLO (per una pedina che non è re): CAMPO, FORTEZZA, ESCAPE.
+OSTACOLO (per una pedina che non è re): CAMPO, FORTEZZA.
 
 **(Contare quante mosse è possibile fare per ogni mossa?)**
 
