@@ -11,24 +11,29 @@ Per tenere conto del fatto che non si deve tornare allo stesso stato forse bisog
 
 ### Valori per euristica in positivo
 
-| Importanza | Nome                  | Valore                   | Descrizione                                                                                                                                                                                        |
-|:----------:|:---------------------:|:------------------------:| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1          | **kingEscaped**       | 400                      | Re entra in escape                                                                                                                                                                                 |
-| 2          | **kingCouldEscape**   | 40                       | Re in linea ad un escape libero                                                                                                                                                                    |
-| 3          | **<u>pawnsEaten</u>** | 2 (white) <br/>3 (black) | Pedine mangiate: 2 * numero di pedine mangiate per bianco e 3 * per nero, questo per rendere il nero più aggressivo e il bianco più difensivo, in quanto i neri hanno molte più pedine dei bianchi |
+(I valori **sottolineati** sono **sempre positivi** a prescindere dal ruolo)
+
+| Importanza | Nome                  | Valore     | Descrizione                     |
+|:----------:|:---------------------:|:----------:| ------------------------------- |
+| 1          | **kingEscaped**       | 4000       | Re entra in escape              |
+| 2          | **kingCouldEscape**   | 40         | Re in linea ad un escape libero |
+| 3          | **<u>pawnsEaten</u>** | 10 + 20 \* | Pedine mangiate                 |
 
 ### Valori per euristica in negativo
 
-Ordinati secondo quantitativo di punti da togliere (più in alto, tolgo più punti, più in basso, tolgo meno punti)
+(I valori **sottolineati** sono **sempre negativi** a prescindere dal ruolo)
 
-1. Re mangiato [nome: kingEaten, valore: -400]
-2. Re in posizione mangiabile [nome: kingEatablePosition, valore: -400]
-2. Nemico/ostacolo nelle direzioni ortogonali attorno alla pedina (raggio 1) e altro nemico nella direzione opposta (raggio infinito. **NB questo valore è sempre negativo, invariante rispetto al ruolo**) [nome: eatablePosition, valore: -20]
-3. Neri vicino ad escape in direzione del re (da annullare in caso di re in fortezza, aumentare quanto più il re è vicino agli escape e quanti più neri stanno bloccando l'escape) [nome: blackBlockingEscapes, valore: -4 * numero di neri che bloccano escape vicino al re -1 * numero di righe/colonne di lontananza da fortezza da parte del re e vicinanza agli escape bloccati]
-4. Pedine perse (**NB questo valore è sempre negativo, invariante rispetto al ruolo**) [nome: pawnsLost, stessa questione delle pedine mangiate, ma con valori alla rovescia]
-5. Ostacolo nelle direzioni ortogonali attorno alla pedina ( raggio 1. **NB questo valore è sempre negativo, invariante rispetto al ruolo**) [nome: nearObstacle, valore: -3]
+| Importanza | Nome                       | Valore                                                                                                                                       | Descrizione                                                                                                                                                                     |
+|:----------:|:--------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------:| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1          | **kingEaten**              | -4000                                                                                                                                        | Re mangiato                                                                                                                                                                     |
+| 2          | **kingEatablePosition**    | -100                                                                                                                                         | Re in posizione mangiabile                                                                                                                                                      |
+| 3          | **<u>eatablePosition</u>** | -20                                                                                                                                          | Nemico/ostacolo nelle direzioni ortogonali attorno alla pedina (raggio 1) e altro nemico nella direzione opposta (raggio infinito)                                              |
+| 4          | **blackBlockingEscapes**   | -4 * numero di neri che bloccano<br/>-1 * numero di righe/colonne di lontananza da fortezza da parte del re e vicinanza agli escape bloccati | Neri vicino ad escape in direzione del re (da annullare in caso di re in fortezza, aumentare quanto più il re è vicino agli escape e quanti più neri stanno bloccando l'escape) |
+| 5          | **<u>pawnsLost</u>**       | 20 + 30 \*                                                                                                                                   | Pedine perse                                                                                                                                                                    |
+| 6          | **<u>nearObstacle</u>**    | -3                                                                                                                                           | Ostacolo nelle direzioni ortogonali attorno alla pedina (raggio 1)                                                                                                              |
 
 ### Formule finali
+
 blackBlockingKingHeuristic = nBlacks * blackBlockingValue + kingPosValue
 
 kingHeuristicValue = kingEatablePositionValue + kingEatablePositionValue + blackBlockingKingHeuristic
