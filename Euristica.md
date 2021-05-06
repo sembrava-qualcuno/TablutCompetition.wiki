@@ -28,3 +28,14 @@ Ordinati secondo quantitativo di punti da togliere (più in alto, tolgo più pun
 3. Neri vicino ad escape in direzione del re (da annullare in caso di re in fortezza, aumentare quanto più il re è vicino agli escape e quanti più neri stanno bloccando l'escape) [nome: blackBlockingEscapes, valore: -4 * numero di neri che bloccano escape vicino al re -1 * numero di righe/colonne di lontananza da fortezza da parte del re e vicinanza agli escape bloccati]
 4. Pedine perse (**NB questo valore è sempre negativo, invariante rispetto al ruolo**) [nome: pawnsLost, stessa questione delle pedine mangiate, ma con valori alla rovescia]
 5. Ostacolo nelle direzioni ortogonali attorno alla pedina ( raggio 1. **NB questo valore è sempre negativo, invariante rispetto al ruolo**) [nome: nearObstacle, valore: -3]
+
+### Formule finali
+blackBlockingKingHeuristic = nBlacks * blackBlockingValue + kingPosValue
+
+kingHeuristicValue = kingEatablePositionValue + kingEatablePositionValue + blackBlockingKingHeuristic
+
+fixedHeuristicsValue = eatablePositionValue + nearObstacleValue + kingHeuristicValue
+
+swappableHeuristicsValue = pawnsEatenValue + pawnsLostValue + kingCouldEscapeValue
+
+heuristicValue = fixedHeuristicsValue +/- swappableHeuristicsValue
