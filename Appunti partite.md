@@ -1,7 +1,5 @@
 # Appunti partite
 
-# 
-
 ## Problemi Importanti!!
 
 - Non viene considerato abbastanza pericoloso quando il re si trova sulla colonna E oppure sulla riga 5
