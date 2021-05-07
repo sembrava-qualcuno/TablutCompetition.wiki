@@ -6,7 +6,7 @@
 
 - I neri prima hanno bloccato il re (D1 -> D3), poi hanno fatto una mossa stupidissima (D3 -> D4) permettendo la vittoria!!
 
-        ![](C:\Users\lucab\AppData\Roaming\marktext\images\2021-05-07-10-42-48-image.png)
+![](./images/partita1.png)
 
 ## Problemi
 
