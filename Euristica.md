@@ -37,6 +37,7 @@ Per tenere conto del fatto che non si deve tornare allo stesso stato forse bisog
 | Importanza | Nome                              | Valore     | Descrizione                     |
 |:----------:|:---------------------------------:|:----------:| ------------------------------- |
 |            | **blockKingCentralPositionValue** | 80         | Blocca il re se è in posizione centrale(colonna E o riga 5) e ha via libera per escape              |
+|            | **surroundKingFortess**           | 100        | Se il re è nel castello tenta di accerchiarlo |
 
 
 
@@ -46,7 +47,11 @@ blackBlockingKingHeuristic = nBlacks * blackBlockingValue + kingPosValue
 
 kingHeuristicValue = kingEatablePositionValue + kingEatablePositionValue + blackBlockingKingHeuristic
 
-fixedHeuristicsValue = eatablePositionValue + nearObstacleValue + kingHeuristicValue
+blackStrategy = blockKingCentralPositionValue + surroundingKingFortess * nBlacksAlreadySurroundingCastle
+
+whiteStrategy = 
+
+fixedHeuristicsValue = eatablePositionValue + nearObstacleValue + kingHeuristicValue + [blackStrategy || whiteStrategy]
 
 swappableHeuristicsValue = pawnsEatenValue + pawnsLostValue + kingCouldEscapeValue
 
