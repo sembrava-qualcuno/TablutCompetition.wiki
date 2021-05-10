@@ -47,7 +47,9 @@ blackBlockingKingHeuristic = nBlacks * blackBlockingValue + kingPosValue
 
 kingHeuristicValue = kingEatablePositionValue + kingEatablePositionValue + blackBlockingKingHeuristic
 
-blackStrategy = blockKingCentralPositionValue + surroundingKingFortressValue * nBlacksAlreadySurroundingCastle
+areBlacksAlreadySurrounding = nBlacksSurroundingCastle >= 2 ? 2 : 1
+
+blackStrategy = blockKingCentralPositionValue + surroundingKingFortressValue * areBlacksAlreadySurrounding
 
 whiteStrategy = 
 
