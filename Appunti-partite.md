@@ -2,7 +2,7 @@
 
 ## <u>Importanti</u>!
 
-- Non viene considerato abbastanza pericoloso quando il re si trova sulla colonna E oppure sulla riga 5
+- Non viene considerato abbastanza pericoloso quando il re si trova sulla colonna E oppure sulla riga 5 DONE
 
 - I neri prima hanno bloccato il re (D1 -> D3), poi hanno fatto una mossa stupidissima (D3 -> D4) permettendo la vittoria!!
 
