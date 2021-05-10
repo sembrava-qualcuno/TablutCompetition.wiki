@@ -32,6 +32,14 @@ Per tenere conto del fatto che non si deve tornare allo stesso stato forse bisog
 | 5          | **<u>pawnsLost</u>**       | 20 + 30 \*                                                                                                                                   | Pedine perse                                                                                                                                                                    |
 | 6          | **<u>nearObstacle</u>**    | -3                                                                                                                                           | Ostacolo nelle direzioni ortogonali attorno alla pedina (raggio 1)                                                                                                              |
 
+### Valori per strategia dei neri
+
+| Importanza | Nome                              | Valore     | Descrizione                     |
+|:----------:|:---------------------------------:|:----------:| ------------------------------- |
+|            | **blockKingCentralPositionValue** | 80         | Blocca il re se è in posizione centrale(colonna E o riga 5) e ha via libera per escape              |
+
+
+
 ### Formule finali
 
 blackBlockingKingHeuristic = nBlacks * blackBlockingValue + kingPosValue
