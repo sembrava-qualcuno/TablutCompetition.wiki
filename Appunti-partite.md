@@ -22,6 +22,6 @@
 
 - I bianchi dovrebbero costruirsi un percorso sicuro verso un escape
 
-- I neri dovrebbero bloccare il re finché è nel castello
+- ~~I neri dovrebbero bloccare il re finché è nel castello~~
 
 - I bianchi devono valutare migliore una mossa che offre due possibili fughe
