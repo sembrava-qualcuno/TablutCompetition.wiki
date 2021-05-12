@@ -24,4 +24,4 @@
 
 - ~~I neri dovrebbero bloccare il re finché è nel castello~~
 
-- I bianchi devono valutare migliore una mossa che offre due possibili fughe
+- ~~I bianchi devono valutare migliore una mossa che offre due possibili fughe~~
