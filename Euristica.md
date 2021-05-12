@@ -16,7 +16,7 @@ Per tenere conto del fatto che non si deve tornare allo stesso stato forse bisog
 | Importanza | Nome                  | Valore     | Descrizione                     |
 |:----------:|:---------------------:|:----------:| ------------------------------- |
 | 1          | **kingEscaped**       | 4000       | Re entra in escape              |
-| 2          | **kingCouldEscape**   | 40         | Re in linea ad un escape libero |
+| 2          | **kingCouldEscape**   | 400        | Re in linea ad un escape libero |
 | 3          | **<u>pawnsEaten</u>** | 10 + 20 \* | Pedine mangiate                 |
 
 ### Valori per euristica in negativo
