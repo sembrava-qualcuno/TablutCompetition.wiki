@@ -38,7 +38,8 @@ Per tenere conto del fatto che non si deve tornare allo stesso stato forse bisog
 |:----------:|:---------------------------------:|:----------:| ------------------------------- |
 |            | **blockKingCentralPositionValue** | 80         | Blocca il re se è in posizione centrale(colonna E o riga 5) e ha via libera per escape              |
 |            | **surroundKingFortressValue**           | 100        | Se il re è nel castello tenta di accerchiarlo |
-|            | **currentBlackBlockingEscape**           | 80        | E' sempre bene per un nero bloccare un escape |
+|            | **currentBlackBlockingEscapeValue**           | 80        | E' sempre bene per un nero bloccare un escape |
+|            | **currentBlackNearKingValue**           | 80        | Se il re è fuori dal castello avvicinarsi al re |
 
 
 
@@ -50,7 +51,7 @@ kingHeuristicValue = kingEatablePositionValue + kingEatablePositionValue + black
 
 areBlacksAlreadySurrounding = nBlacksSurroundingCastle >= 2 ? 2 : 1
 
-blackStrategy = blockKingCentralPositionValue + surroundingKingFortressValue * areBlacksAlreadySurrounding
+blackStrategy = blockKingCentralPositionValue + surroundingKingFortressValue * areBlacksAlreadySurrounding + currentBlackNearKingValue
 
 whiteStrategy = 
 
