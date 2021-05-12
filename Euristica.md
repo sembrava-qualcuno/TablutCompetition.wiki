@@ -59,7 +59,7 @@ areBlacksAlreadySurrounding = nBlacksSurroundingCastle >= 2 ? 2 : 1
 
 blackStrategy = blockKingCentralPositionValue + surroundingKingFortressValue * areBlacksAlreadySurrounding + currentBlackNearKingValue
 
-whiteStrategy = defendKingValue
+whiteStrategy = defendKingValue + kingInCentralPositionValue
 
 fixedHeuristicsValue = eatablePositionValue + nearObstacleValue + kingHeuristicValue + [blackStrategy || whiteStrategy]
 
