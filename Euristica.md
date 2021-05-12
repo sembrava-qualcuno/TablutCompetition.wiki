@@ -41,6 +41,11 @@ Per tenere conto del fatto che non si deve tornare allo stesso stato forse bisog
 |            | **currentBlackBlockingEscapeValue**           | 80        | E' sempre bene per un nero bloccare un escape |
 |            | **currentBlackNearKingValue**           | 80        | Se il re è fuori dal castello avvicinarsi al re |
 
+### Valori per strategia dei binachi
+
+| Importanza | Nome                              | Valore     | Descrizione                     |
+|:----------:|:---------------------------------:|:----------:| ------------------------------- |
+|            | **defendKingValue** | 80         | Blocca la sottoporzione della mappa in cui il re si sta spostando verso gli escape |
 
 
 ### Formule finali
@@ -53,7 +58,7 @@ areBlacksAlreadySurrounding = nBlacksSurroundingCastle >= 2 ? 2 : 1
 
 blackStrategy = blockKingCentralPositionValue + surroundingKingFortressValue * areBlacksAlreadySurrounding + currentBlackNearKingValue
 
-whiteStrategy = 
+whiteStrategy = defendKingValue
 
 fixedHeuristicsValue = eatablePositionValue + nearObstacleValue + kingHeuristicValue + [blackStrategy || whiteStrategy]
 
