@@ -46,6 +46,7 @@ Per tenere conto del fatto che non si deve tornare allo stesso stato forse bisog
 | Importanza | Nome                              | Valore     | Descrizione                     |
 |:----------:|:---------------------------------:|:----------:| ------------------------------- |
 |            | **defendKingValue** | 80         | Blocca la sottoporzione della mappa in cui il re si sta spostando verso gli escape |
+|            | **kingInCentralPositionValue** | 80         | Le posizioni centrali sono favorevoli per il re: più possibilità di escape |
 
 
 ### Formule finali
