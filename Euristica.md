@@ -13,41 +13,40 @@ Per tenere conto del fatto che non si deve tornare allo stesso stato forse bisog
 
 (I valori **sottolineati** sono **sempre positivi** a prescindere dal ruolo)
 
-| Importanza | Nome                  | Valore     | Descrizione                     |
-|:----------:|:---------------------:|:----------:| ------------------------------- |
-| 1          | **kingEscaped**       | 4000       | Re entra in escape              |
-| 2          | **kingCouldEscape**   | 400        | Re in linea ad un escape libero |
-| 3          | **<u>pawnsEaten</u>** | 10 + 20 \* | Pedine mangiate                 |
+| Importanza | Nome                  | Descrizione                     | Valore     |
+|:----------:|:---------------------:| ------------------------------- |:----------:|
+| 1          | **kingEscaped**       | Re entra in escape              | 4000       |
+| 2          | **kingCouldEscape**   | Re in linea ad un escape libero | 400        |
+| 3          | **<u>pawnsEaten</u>** | Pedine mangiate                 | 10 + 20 \* |
 
 ### Valori per euristica in negativo
 
 (I valori **sottolineati** sono **sempre negativi** a prescindere dal ruolo)
 
-| Importanza | Nome                       | Valore                                                                                                                                       | Descrizione                                                                                                                                                                     |
-|:----------:|:--------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------:| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1          | **kingEaten**              | -4000                                                                                                                                        | Re mangiato                                                                                                                                                                     |
-| 2          | **kingEatablePosition**    | -100                                                                                                                                         | Re in posizione mangiabile                                                                                                                                                      |
-| 3          | **<u>eatablePosition</u>** | -20                                                                                                                                          | Nemico/ostacolo nelle direzioni ortogonali attorno alla pedina (raggio 1) e altro nemico nella direzione opposta (raggio infinito)                                              |
-| 4          | **blackBlockingEscapes**   | -4 * numero di neri che bloccano<br/>-1 * numero di righe/colonne di lontananza da fortezza da parte del re e vicinanza agli escape bloccati | Neri vicino ad escape in direzione del re (da annullare in caso di re in fortezza, aumentare quanto più il re è vicino agli escape e quanti più neri stanno bloccando l'escape) |
-| 5          | **<u>pawnsLost</u>**       | 20 + 30 \*                                                                                                                                   | Pedine perse                                                                                                                                                                    |
-| 6          | **<u>nearObstacle</u>**    | -3                                                                                                                                           | Ostacolo nelle direzioni ortogonali attorno alla pedina (raggio 1)                                                                                                              |
+| Importanza | Nome                       | Descrizione                                                                                                                                                                     | Valore                                                                                                                                       |
+|:----------:|:--------------------------:| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |:--------------------------------------------------------------------------------------------------------------------------------------------:|
+| 1          | **kingEaten**              | Re mangiato                                                                                                                                                                     | -4000                                                                                                                                        |
+| 2          | **kingEatablePosition**    | Re in posizione mangiabile                                                                                                                                                      | -100                                                                                                                                         |
+| 3          | **<u>eatablePosition</u>** | Nemico/ostacolo nelle direzioni ortogonali attorno alla pedina (raggio 1) e altro nemico nella direzione opposta (raggio infinito)                                              | -20                                                                                                                                          |
+| 4          | **blackBlockingEscapes**   | Neri vicino ad escape in direzione del re (da annullare in caso di re in fortezza, aumentare quanto più il re è vicino agli escape e quanti più neri stanno bloccando l'escape) | -4 * numero di neri che bloccano<br/>-1 * numero di righe/colonne di lontananza da fortezza da parte del re e vicinanza agli escape bloccati |
+| 5          | **<u>pawnsLost</u>**       | Pedine perse                                                                                                                                                                    | 20 + 30 \*                                                                                                                                   |
+| 6          | **<u>nearObstacle</u>**    | Ostacolo nelle direzioni ortogonali attorno alla pedina (raggio 1)                                                                                                              | -3                                                                                                                                           |
 
 ### Valori per strategia dei neri
 
-| Importanza | Nome                              | Valore     | Descrizione                     |
-|:----------:|:---------------------------------:|:----------:| ------------------------------- |
-|            | **blockKingCentralPositionValue** | 80         | Blocca il re se è in posizione centrale(colonna E o riga 5) e ha via libera per escape              |
-|            | **surroundKingFortressValue**           | 100        | Se il re è nel castello tenta di accerchiarlo |
-|            | **currentBlackBlockingEscapeValue**           | 80        | E' sempre bene per un nero bloccare un escape |
-|            | **currentBlackNearKingValue**           | 80        | Se il re è fuori dal castello avvicinarsi al re |
+| Importanza | Nome                                | Descrizione                                                                            | Valore |
+|:----------:|:-----------------------------------:| -------------------------------------------------------------------------------------- |:------:|
+|            | **blockKingCentralPositionValue**   | Blocca il re se è in posizione centrale(colonna E o riga 5) e ha via libera per escape | 80     |
+|            | **surroundKingFortressValue**       | Se il re è nel castello tenta di accerchiarlo                                          | 100    |
+|            | **currentBlackBlockingEscapeValue** | E' sempre bene per un nero bloccare un escape                                          | 80     |
+|            | **currentBlackNearKingValue**       | Se il re è fuori dal castello avvicinarsi al re                                        | 80     |
 
 ### Valori per strategia dei bianchi
 
-| Importanza | Nome                              | Valore     | Descrizione                     |
-|:----------:|:---------------------------------:|:----------:| ------------------------------- |
-|            | **defendKingValue** | 80         | Blocca la sottoporzione della mappa in cui il re si sta spostando verso gli escape |
-|            | **kingInCentralPositionValue** | 80         | Le posizioni centrali sono favorevoli per il re: più possibilità di escape |
-
+| Importanza | Nome                           | Descrizione                                                                        | Valore |
+|:----------:|:------------------------------:| ---------------------------------------------------------------------------------- |:------:|
+|            | **defendKingValue**            | Blocca la sottoporzione della mappa in cui il re si sta spostando verso gli escape | 80     |
+|            | **kingInCentralPositionValue** | Le posizioni centrali sono favorevoli per il re: più possibilità di escape         | 80     |
 
 ### Formule finali
 
