@@ -41,7 +41,7 @@ Per tenere conto del fatto che non si deve tornare allo stesso stato forse bisog
 |            | **currentBlackBlockingEscapeValue**           | 80        | E' sempre bene per un nero bloccare un escape |
 |            | **currentBlackNearKingValue**           | 80        | Se il re è fuori dal castello avvicinarsi al re |
 
-### Valori per strategia dei binachi
+### Valori per strategia dei bianchi
 
 | Importanza | Nome                              | Valore     | Descrizione                     |
 |:----------:|:---------------------------------:|:----------:| ------------------------------- |
